@@ -54,8 +54,8 @@ To run any project:
 ### 1. Clone this repository:
 
 ```bash
-git clone https://github.com/your-username/python-mini-projects.git
-cd python-mini-projects
+git clone https://github.com/sujalsungat414/GUI-Projects-Python.git
+cd GUI-Products-Python
 ```
 
 ### 2. Install any required libraries:
@@ -67,7 +67,7 @@ pip install qrcode
 ### 3. Run the script:
 
 ```bash
-python project_name.py
+python simple_login.py
 ```
 
 ## 📌 Note
